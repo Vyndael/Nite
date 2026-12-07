@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.12"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-202123-ov0g",
+      "title": "Get Mesmorized",
+      "commanders": [
+        "Get Mesmorized"
+      ],
+      "guild": {
+        "id": "9E5A4F68-9C53-4C23-8C69-1918E2F2CFC1",
+        "name": "Lurk In Absolute Darkness",
+        "tag": "Nite"
+      },
+      "dateStart": "2026-12-07T01:21:23.000Z",
+      "dateEnd": "2026-12-07T02:05:04.742Z",
+      "dateLabel": "12/6/2026, 8:21:23 PM - 12/6/2026, 9:05:04 PM",
+      "url": "https://Vyndael.github.io/Nite/?report=20261206-202123-ov0g",
+      "publishedBy": "Vyndael",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261107-200758-o8e5",
       "title": "Get Mesmorized",
